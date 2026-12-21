@@ -4,7 +4,8 @@ Chaque exécution fabrique **UN** short de 40 s et le publie **en public** sur l
 Créneaux : **7h** et **21h**, heure de Paris. Répondre et écrire en français.
 
 ## Règles fixes (demandées par le propriétaire de la chaîne)
-- Les 5 vidéos déjà envoyées en privé (ids mUiiv_-Boa8, VzkhDEUguVY, jPWgOj2cqtg, jq42Ki4L_P4, Tm5F9Z5LrjY) **restent privées** : ne jamais les modifier.
+- Les 5 vidéos envoyées le 21 décembre (ids jPWgOj2cqtg, jq42Ki4L_P4, Tm5F9Z5LrjY, VzkhDEUguVY, mUiiv_-Boa8) sont publiées du 21 au 23 décembre par des tâches séparées : ne jamais les modifier.
+- Les fabrications automatiques commencent le 24 décembre à 7h.
 - Chaque short publié est **nouveau** : prendre le premier sujet non coché de `sujets.md`.
 - Description YouTube **sans aucun emoji**.
 - Voix : ElevenLabs, voix « Pierre - News Presenter », voice_id `zNijNwkR2nhHrbrmJITT`, modèle `eleven_v4`, 1 prise (generations_count 1), avec balises de ton ([excited], [dramatic], [mysterious], [fast-paced]).
