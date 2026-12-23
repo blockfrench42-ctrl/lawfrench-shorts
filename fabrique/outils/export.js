@@ -13,7 +13,7 @@ const fs = require('fs');
     const vb = voiceBuf;
     AC = off;
     master = off.createGain(); master.gain.value = 0.85; master.connect(off.destination);
-    sfxBus = off.createGain(); sfxBus.connect(master);
+    sfxBus = off.createGain(); sfxBus.gain.value = 0.6; sfxBus.connect(master);
     musBus = off.createGain(); musBus.gain.value = 0.5; musBus.connect(master);
     NB = off.createBuffer(1, SR * 2, SR); const d = NB.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
     voiceGain = null; voiceBuf = vb;
