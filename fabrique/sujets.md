@@ -1,6 +1,6 @@
 # Sujets à traiter (prendre le premier non coché)
 
-- [ ] Ton chien mord le livreur dans ton jardin (détail : le portail était ouvert, pas de panneau)
+- [x] Ton chien mord le livreur dans ton jardin (détail : le portail était ouvert, pas de panneau)
 - [ ] Tu filmes une bagarre au lieu d'aider (détail : la victime était inconsciente)
 - [ ] Tu fuis un contrôle de police à scooter (détail : ton passager mineur sans casque)
 - [ ] Tu achètes un iPhone volé sur un site d'annonces (détail : prix 150 €, pas de facture) — recel
