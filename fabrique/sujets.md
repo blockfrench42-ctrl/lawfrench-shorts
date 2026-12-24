@@ -2,7 +2,7 @@
 
 - [x] Ton chien mord le livreur dans ton jardin (détail : le portail était ouvert, pas de panneau)
 - [x] Tu filmes une bagarre au lieu d'aider (détail : la victime était inconsciente)
-- [ ] Tu fuis un contrôle de police à scooter (détail : ton passager mineur sans casque)
+- [x] Tu fuis un contrôle de police à scooter (détail : ton passager mineur sans casque)
 - [ ] Tu achètes un iPhone volé sur un site d'annonces (détail : prix 150 €, pas de facture) — recel
 - [x] Tu gardes un portefeuille trouvé (détail : sa carte d'identité était dedans)
 - [ ] Ton ado harcèle un prof sur les réseaux : les parents paient ? (art. 1242 Code civil)
