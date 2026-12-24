@@ -4,7 +4,7 @@
 - [ ] Tu filmes une bagarre au lieu d'aider (détail : la victime était inconsciente)
 - [ ] Tu fuis un contrôle de police à scooter (détail : ton passager mineur sans casque)
 - [ ] Tu achètes un iPhone volé sur un site d'annonces (détail : prix 150 €, pas de facture) — recel
-- [ ] Tu gardes un portefeuille trouvé (détail : sa carte d'identité était dedans)
+- [x] Tu gardes un portefeuille trouvé (détail : sa carte d'identité était dedans)
 - [ ] Ton ado harcèle un prof sur les réseaux : les parents paient ? (art. 1242 Code civil)
 - [ ] Tu publies une photo intime de ton ex (art. 226-2-1 Code pénal)
 - [ ] Tu insultes un policier pendant un contrôle (outrage, art. 433-5)
