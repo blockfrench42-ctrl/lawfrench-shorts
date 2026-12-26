@@ -8,7 +8,7 @@ st = [float(v) for v in re.findall(r'silence_start: ([\d.]+)', log)]; en = [floa
 cands = [(a + b) / 2 for a, b in zip(st, en)]
 dur = len(x) / SR; chars = np.cumsum([len(t) for _, _, t in L]); expect = chars[:-1] / chars[-1] * dur
 A = os.environ.get('ASR_DIR', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'asr', 'sherpa-onnx-whisper-small')) + '/'
-asr = sherpa_onnx.OfflineRecognizer.from_whisper(encoder=A + 'small-encoder.int8.onnx', decoder=A + 'small-decoder.int8.onnx', tokens=A + 'small-tokens.txt', language='fr', task='transcribe', num_threads=4)
+asr = sherpa_onnx.OfflineRecognizer.from_whisper(encoder=A + 'small-encoder.int8.onnx', decoder=A + 'small-decoder.int8.onnx', tokens=A + 'small-tokens.txt', language='fr', task='transcribe', num_threads=max(1, (os.cpu_count() or 4) // int(os.environ.get("PARALLELE", "1"))))
 w = lambda s: re.findall(r"[a-zàâçéèêëîïôûùüÿœ0-9]+", s.lower())
 def hear(seg):
     seg = np.concatenate([np.zeros(int(0.6 * SR), np.float32), seg, np.zeros(int(0.8 * SR), np.float32)])

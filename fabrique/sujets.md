@@ -3,15 +3,15 @@
 - [x] Ton chien mord le livreur dans ton jardin (détail : le portail était ouvert, pas de panneau)
 - [x] Tu filmes une bagarre au lieu d'aider (détail : la victime était inconsciente)
 - [x] Tu fuis un contrôle de police à scooter (détail : ton passager mineur sans casque)
-- [ ] Tu achètes un iPhone volé sur un site d'annonces (détail : prix 150 €, pas de facture) — recel
+- [x] Tu achètes un iPhone volé sur un site d'annonces (détail : prix 150 €, pas de facture) — recel
 - [x] Tu gardes un portefeuille trouvé (détail : sa carte d'identité était dedans)
 - [ ] Ton ado harcèle un prof sur les réseaux : les parents paient ? (art. 1242 Code civil)
-- [ ] Tu publies une photo intime de ton ex (art. 226-2-1 Code pénal)
-- [ ] Tu insultes un policier pendant un contrôle (outrage, art. 433-5)
+- [x] Tu publies une photo intime de ton ex (art. 226-2-1 Code pénal)
+- [x] Tu insultes un policier pendant un contrôle (outrage, art. 433-5)
 - [ ] Tu conduis le téléphone à la main et tu blesses un cycliste
-- [ ] Tu pars sans payer au restaurant (filouterie, art. 313-5)
+- [x] Tu pars sans payer au restaurant (filouterie, art. 313-5)
 - [ ] Tu prends la carte bancaire de ta mère (immunité familiale, art. 311-12)
-- [ ] Tu prêtes ton compte bancaire à un pote contre 200 € (blanchiment)
+- [x] Tu prêtes ton compte bancaire à un pote contre 200 € (blanchiment)
 - [ ] Tu caches un ami recherché par la police (art. 434-6)
 - [ ] Tu fais du rodéo urbain sur un parking (art. L236-1 Code de la route)
 - [ ] Tu menaces quelqu'un par message vocal (menaces, art. 222-17)
