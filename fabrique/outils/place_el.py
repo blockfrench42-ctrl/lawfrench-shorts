@@ -39,4 +39,4 @@ for (a, b, txt), c0, c1 in zip(L, cuts, cuts[1:]):
     score = difflib.SequenceMatcher(None, w(txt), w(heard)).ratio(); bad += score < 0.75
     print(f'{a:5.1f}s {len(seg)/SR:4.1f}/{slot:.1f}s x{max(sp,1):.2f} score={score:.2f} | {heard}')
     i0 = int((a + 0.1) * SR); out[i0:i0 + len(seg)] += seg[:len(out) - i0]
-sf.write(OUT, out, SR); print('lignes douteuses:', bad)
+sf.write(OUT, out, SR); print('coupures:', ','.join(f'{c:.2f}' for c in cuts[1:-1])); print('lignes douteuses:', bad)

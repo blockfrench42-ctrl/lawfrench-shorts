@@ -32,4 +32,4 @@
 - [ ] Tu bloques la porte d'un ascenseur et quelqu'un se blesse
 
 ## Déjà publiés avant l'automatisation (ne pas refaire)
-assurance et garage incendié, rayure sur le parking, colis volé, mamie et scooter, homme ivre poussé (légitime défense), homme saoul mort de froid, locataire et serrure, coup de pistolet, refus de souffler, voisin qui fait la fête, soirée cocaïne, pétard du 31, voiture prêtée, cambrioleur frappé, voleur plaqué, sans permis pour sauver un ami
+virement bancaire par erreur, laxatif dans un verre, garage piégé, fausse alerte à la bombe, gifle au supermarché, assurance et garage incendié, rayure sur le parking, colis volé, mamie et scooter, homme ivre poussé (légitime défense), homme saoul mort de froid, locataire et serrure, coup de pistolet, refus de souffler, voisin qui fait la fête, soirée cocaïne, pétard du 31, voiture prêtée, cambrioleur frappé, voleur plaqué, sans permis pour sauver un ami

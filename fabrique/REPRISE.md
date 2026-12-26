@@ -50,3 +50,10 @@ Pour ElevenLabs : générer chaque ligne de `linesN.json` (modèle multilingue, 
 - Voix : ElevenLabs (texte complet), puis `python3 tts/place_el.py linesN.json full.mp3 60.5 vNel.wav [coupures]`. Les coupures exactes se lisent dans les horodatages de mots (« words ») que renvoie creative_get_flow_run_status ; sinon découpage automatique aux silences.
 - `scripts/finish.sh N slug` : effets audio, intégration de la voix, export MP4, contrôle.
 - Descriptions YouTube : toujours fournies, SANS emoji.
+
+## Voix Google (vidéos 19 à 23)
+- `fabrique/outils/voix_google.py` : voix Gemini « Charon », une requête par vidéo, texte seul (toute consigne ajoutée est lue à voix haute). Palier gratuit : 3 requêtes par minute.
+- Clé : secret réseau `x-goog-api-key` sur `generativelanguage.googleapis.com`. Jamais dans le dépôt.
+- Dire « cinq années » plutôt que « cinq ans de » (entendu « cinquante »).
+- `energique({...})` dans `outils/common.js` : tout un short de 40 s en un seul objet (exemples : scenes19 à scenes23).
+- Exports en parallèle : lancer chacun depuis son propre dossier `travail/N` (mix.wav est écrit dans le dossier courant).
