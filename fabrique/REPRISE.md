@@ -57,3 +57,8 @@ Pour ElevenLabs : générer chaque ligne de `linesN.json` (modèle multilingue, 
 - Dire « cinq années » plutôt que « cinq ans de » (entendu « cinquante »).
 - `energique({...})` dans `outils/common.js` : tout un short de 40 s en un seul objet (exemples : scenes19 à scenes23).
 - Exports en parallèle : lancer chacun depuis son propre dossier `travail/N` (mix.wav est écrit dans le dossier courant).
+
+## Limites constatées (27 déc. 2026)
+- Envoi YouTube par Zapier : bloqué (« throttled ») après 5 envois, constaté le 26 et le 27 décembre ; ça repart le lendemain.
+- `publish_at` + `private` marche sur cette chaîne : YouTube publie seul à l'heure dite.
+- Voix Google gratuite : 10 requêtes par jour et par modèle ; `gemini-3.8-flash-lite-tts` a la même voix (Charon).
