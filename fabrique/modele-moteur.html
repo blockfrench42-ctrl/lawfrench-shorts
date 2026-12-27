@@ -846,7 +846,7 @@ function renderAt(time) {
   ctx.save();
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.clearRect(0, 0, W, H);
-  const z = 1 + 0.08 * (t / sc.d);
+  const z = sc.fixe ? 1 : 1 + 0.08 * (t / sc.d);
   ctx.translate(540, 960); ctx.scale(z, z); ctx.translate(-540, -960);
   if (sc.shake) for (const a of sc.shake) { const k = t - a; if (k > 0 && k < 0.35) ctx.translate(Math.sin(k * 90) * 24 * (1 - k / 0.35), Math.cos(k * 70) * 16 * (1 - k / 0.35)); }
   sc.draw(t);
@@ -896,6 +896,7 @@ SFX.siren = (at, dur) => { const o = osc('triangle', at, dur), g = AC.createGain
 SFX.rewind = (at, dur) => { const o = osc('square', at, dur), f = AC.createBiquadFilter(), g = AC.createGain(); f.type = 'lowpass'; f.frequency.value = 1800; o.frequency.setValueAtTime(900, at); o.frequency.exponentialRampToValueAtTime(220, at + dur); g.gain.setValueAtTime(0.0001, at); g.gain.linearRampToValueAtTime(0.08, at + 0.1); g.gain.setValueAtTime(0.08, at + dur - 0.1); g.gain.linearRampToValueAtTime(0.0001, at + dur); o.connect(f).connect(g).connect(sfxBus); };
 SFX.drill = (at, dur) => { const o = osc('sawtooth', at, dur), l = osc('sine', at, dur), lg = AC.createGain(), f = AC.createBiquadFilter(), g = AC.createGain(); o.frequency.value = 180; l.frequency.value = 14; lg.gain.value = 0.05; f.type = 'bandpass'; f.frequency.value = 1400; f.Q.value = 2; g.gain.setValueAtTime(0.0001, at); g.gain.linearRampToValueAtTime(0.08, at + 0.1); g.gain.setValueAtTime(0.08, at + dur - 0.1); g.gain.linearRampToValueAtTime(0.0001, at + dur); l.connect(lg).connect(g.gain); o.connect(f).connect(g).connect(sfxBus); };
 function scheduleMusic(t0) {
+  if (SC[0].musique) return SC[0].musique(t0); // ambiance sur mesure (formats hors loi)
   const beat = 60 / 128, bass = [55, 55, 43.65, 49];
   for (let b = 0; b * beat < TOTAL - 0.5; b++) {
     const at = t0 + b * beat;
