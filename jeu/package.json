@@ -1,0 +1,11 @@
+{
+  "name": "horizon-corse",
+  "productName": "Horizon Corse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "main.cjs",
+  "scripts": { "start": "electron .", "test": "node test.js", "build": "bash construire.sh" },
+  "dependencies": { "three": "0.170.0" },
+  "devDependencies": { "electron": "33.2.1" }
+}

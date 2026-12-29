@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Horizon Corse</title>
+<style>
+:root{--r:#e0301e;--f:Bahnschrift,"Segoe UI Variable Display","Segoe UI","DejaVu Sans",sans-serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#0b0d10;color:#f4f3ef;font:16px/1.4 var(--f);user-select:none}
+canvas{display:block}#vue{position:fixed;inset:0;width:100%;height:100%}[hidden]{display:none!important}
+#charge{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:18px;background:#0b0d10;z-index:9}#charge b{font-size:52px;font-weight:700}
+#menu{position:fixed;inset:0;display:grid;grid-template-columns:380px 1fr;pointer-events:none}
+#menu>section{pointer-events:auto;background:rgba(11,13,16,.88);padding:30px 28px;display:flex;flex-direction:column;gap:18px;overflow:auto;scrollbar-width:thin;scrollbar-color:#454b53 transparent}
+h1{margin:0;font-size:44px;line-height:1;font-weight:700}h2{margin:0 0 8px;font-size:15px;font-weight:600;color:#b9b8b2}
+.ch{display:grid;grid-template-columns:1fr 1fr;gap:6px}button{font:inherit;color:inherit;background:#23272d;border:2px solid transparent;border-radius:5px;padding:9px 11px;text-align:left;cursor:pointer}button:hover{background:#30363e}button:focus-visible{outline:2px solid #fff;outline-offset:2px}button[aria-pressed=true]{border-color:var(--r);background:#33211f}
+#go{background:var(--r);font-size:22px;font-weight:700;text-align:center;padding:14px}#go:hover{background:#f2412e}.coul{display:flex;gap:7px;flex-wrap:wrap}.coul button{width:33px;height:33px;padding:0;border-radius:50%}.coul button[aria-pressed=true]{border-color:#fff}
+#fiche{align-self:end;justify-self:end;margin:36px;text-align:right;text-shadow:0 2px 14px #000a}#fiche b{font-size:56px;line-height:1;display:block}#fiche p{margin:6px 0 0;font-size:19px}
+#aide{color:#b9b8b2;font-size:14px;line-height:1.65}#aide b{color:#f4f3ef;font-weight:600}
+#hud{position:fixed;inset:0;pointer-events:none}#comp{position:absolute;right:26px;bottom:20px;width:300px;height:300px}#carte{position:absolute;left:26px;bottom:26px;width:230px;height:230px;border-radius:50%}#roues{position:absolute;left:280px;bottom:26px;width:150px;height:150px}
+#tours{position:absolute;top:24px;left:26px;background:rgba(11,13,16,.72);border-radius:6px;padding:12px 18px;font-variant-numeric:tabular-nums;min-width:230px}#tours b{font-size:36px;line-height:1.1;display:block}#tours span{display:flex;justify-content:space-between;gap:20px;font-size:15px}
+#msg{position:absolute;top:19%;left:50%;transform:translateX(-50%);font-size:30px;font-weight:700;text-shadow:0 2px 12px #000c;text-align:center;opacity:0;transition:opacity .35s}#ips{position:absolute;top:10px;right:14px;font-size:13px;opacity:.7}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.min.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head>
+<body><canvas id="vue"></canvas>
+<div id="charge"><b>Horizon Corse</b><span id="etape">Création de l'île…</span></div>
+<div id="menu" hidden><section>
+  <h1>Horizon Corse</h1><button id="go">Conduire</button>
+  <div><h2>Voiture</h2><div class="ch" id="m-voiture"></div></div><div><h2>Couleur</h2><div class="coul" id="m-couleur"></div></div>
+  <div><h2>Départ</h2><div class="ch" id="m-lieu"></div></div><div><h2>Heure</h2><div class="ch" id="m-heure"></div></div>
+  <div><h2>Conduite</h2><div class="ch" id="m-aides"></div></div><div><h2>Graphismes</h2><div class="ch" id="m-qualite"></div></div>
+  <div id="aide"><b>Z S Q D</b> ou <b>flèches</b> conduire · <b>Espace</b> frein à main<br><b>E</b> / <b>A</b> rapport + / − · <b>C</b> caméra · <b>R</b> remettre sur la route<br><b>H</b> phares · <b>T</b> heure · <b>K</b> couper le son<br><b>Échap</b> menu · <b>F11</b> plein écran · <b>Alt+F4</b> quitter<br>Manette : gâchettes, stick gauche, A / X rapports, Y caméra, B frein à main</div>
+</section><div id="fiche"><b></b><p></p></div></div>
+<div id="hud" hidden><canvas id="comp" width="600" height="600"></canvas><canvas id="carte" width="460" height="460"></canvas><canvas id="roues" width="300" height="300"></canvas>
+<div id="tours" hidden><b></b><span>Écart<i></i></span><span>Dernier<i></i></span><span>Meilleur<i></i></span></div><div id="msg"></div><div id="ips"></div></div>
+<script type="module" src="src/jeu.js"></script></body></html>
