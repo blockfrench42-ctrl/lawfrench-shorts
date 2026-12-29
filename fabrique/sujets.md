@@ -10,7 +10,7 @@
 - [x] Tu insultes un policier pendant un contrôle (outrage, art. 433-5)
 - [ ] Tu conduis le téléphone à la main et tu blesses un cycliste
 - [x] Tu pars sans payer au restaurant (filouterie, art. 313-5)
-- [ ] Tu prends la carte bancaire de ta mère (immunité familiale, art. 311-12)
+- [x] Tu prends la carte bancaire de ta mère (immunité familiale, art. 311-12)
 - [x] Tu prêtes ton compte bancaire à un pote contre 200 € (blanchiment)
 - [ ] Tu caches un ami recherché par la police (art. 434-6)
 - [ ] Tu fais du rodéo urbain sur un parking (art. L236-1 Code de la route)
@@ -30,6 +30,10 @@
 - [ ] Tu fais un faux certificat médical pour sécher le travail
 - [ ] Tu prends la voiture de tes parents sans permis pour aller en soirée
 - [ ] Tu bloques la porte d'un ascenseur et quelqu'un se blesse
+
+- [x] Cadeau de Noël : le magasin doit rembourser ? (art. L221-18 Code conso)
+- [x] Ton patron t'appelle pendant tes vacances (art. L2242-17 Code du travail)
+- [x] Tu manges au supermarché avant de payer (art. 311-1)
 
 ## Déjà publiés avant l'automatisation (ne pas refaire)
 virement bancaire par erreur, laxatif dans un verre, garage piégé, fausse alerte à la bombe, gifle au supermarché, assurance et garage incendié, rayure sur le parking, colis volé, mamie et scooter, homme ivre poussé (légitime défense), homme saoul mort de froid, locataire et serrure, coup de pistolet, refus de souffler, voisin qui fait la fête, soirée cocaïne, pétard du 31, voiture prêtée, cambrioleur frappé, voleur plaqué, sans permis pour sauver un ami
